@@ -1,0 +1,7 @@
+# nunca enviar ao GitHub
+chave_esri.js
+.streamlit/secrets.toml
+dados_fonte/
+*.gpkg
+*.gpkg-*
+*.qgz
